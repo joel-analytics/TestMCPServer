@@ -1,0 +1,8 @@
+ea23aidb_high = (description= (retry_count=20)(retry_delay=3)(address=(protocol=tcps)(port=1522)(host=adb.uk-london-1.oraclecloud.com))(connect_data=(service_name=g2712b05a2cf641_ea23aidb_high.adb.oraclecloud.com))(security=(ssl_server_dn_match=yes)))
+
+ea23aidb_low = (description= (retry_count=20)(retry_delay=3)(address=(protocol=tcps)(port=1522)(host=adb.uk-london-1.oraclecloud.com))(connect_data=(service_name=g2712b05a2cf641_ea23aidb_low.adb.oraclecloud.com))(security=(ssl_server_dn_match=yes)))
+
+ea23aidb_medium = (description= (retry_count=20)(retry_delay=3)(address=(protocol=tcps)(port=1522)(host=adb.uk-london-1.oraclecloud.com))(connect_data=(service_name=g2712b05a2cf641_ea23aidb_medium.adb.oraclecloud.com))(security=(ssl_server_dn_match=yes)))
+
+
+

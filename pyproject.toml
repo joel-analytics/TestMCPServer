@@ -1,0 +1,20 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "oracle-sales-mcp"
+version = "0.1.0"
+description = "MCP server for Oracle sales data analysis"
+readme = "README.md"
+requires-python = ">=3.8"
+license = "MIT"
+keywords = ["oracle", "mcp", "sales", "database"]
+dependencies = [
+    "oracledb>=1.4.1",
+    "python-dotenv>=1.0.0",
+]
+
+[project.urls]
+Documentation = "https://modelcontextprotocol.io"
+Repository = "https://github.com/joel=analytics/oracle-sales-mcp"
