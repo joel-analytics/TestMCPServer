@@ -1,6 +1,6 @@
 # Oracle Sales MCP Server
 
-An easy-to-use Model Context Protocol (MCP) server that provides AI models with direct access to Oracle sales data. This server demonstrates how to bridge the gap between AI language models and enterprise databases using the MCP protocol.
+An easy-to-use Model Context Protocol (MCP) server that provides AI models (LLMs) with direct access to Oracle sales data in an ADW schema. This server demonstrates how to bridge the gap between AI language models and enterprise databases using the MCP protocol.
 
 ## Features
 
@@ -281,3 +281,4 @@ Contributions are welcome! Please check our contribution guidelines in CONTRIBUT
    - Integration tests
    - Performance benchmarks
    - Security testing
+
